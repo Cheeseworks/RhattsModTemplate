@@ -1,14 +1,13 @@
-# [<img src="logo.png" width="25" alt="The mod's logo." />](https://geode-sdk.org/mods/cheeseworks.template) Template
-My mod template for convenience!
+<div align="center">
+<h1><a href="https://geode-sdk.org/mods/cheeseworks.template"><img src="logo.png" width="25" alt="The mod's logo." /></a> Template</h1>
 
-> [<img alt="YouTube" src="https://img.shields.io/youtube/channel/subscribers/UCi2M6N_ff1UC6MyfWzKQvgg?style=for-the-badge&logo=youtube&logoColor=ffffff&label=YouTube">](https://www.youtube.com/@cheese_works/) [<img alt="Bluesky" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpublic.api.bsky.app%2Fxrpc%2Fapp.bsky.actor.getProfile%2F%3Factor%3Dcheeseworks.gay&query=%24.followersCount&style=for-the-badge&logo=bluesky&logoColor=ffffff&label=Bluesky">](https://bsky.app/profile/cheeseworks.gay) [<img alt="Discord" src="https://img.shields.io/discord/460081436637134859?style=for-the-badge&logo=discord&logoColor=ffffff&label=Discord">](https://dsc.gg/cubic)
+[![Mod Version](https://api.geode-sdk.org/v1/mods/cheeseworks.template/status_badge?stat=version)](https://geode-sdk.org/mods/cheeseworks.template)
+[![Downloads](https://api.geode-sdk.org/v1/mods/cheeseworks.template/status_badge?stat=downloads)](https://geode-sdk.org/mods/cheeseworks.template)
+[![Geometry Dash Version](https://api.geode-sdk.org/v1/mods/cheeseworks.template/status_badge?stat=gd_version)](https://geode-sdk.org/mods/cheeseworks.template)
+[![Geode Version](https://api.geode-sdk.org/v1/mods/cheeseworks.template/status_badge?stat=geode_version)](https://geode-sdk.org/mods/cheeseworks.template)
 
-> [<img alt="Latest Version" src="https://img.shields.io/github/v/release/BlueWitherer/Template?include_prereleases&sort=semver&display_name=release&style=for-the-badge&logo=github&logoColor=ffffff&label=Version">](../../releases/) [<img alt="Code License" src="https://img.shields.io/github/license/BlueWitherer/Template?style=for-the-badge&logo=gnu&logoColor=ffffff&label=License">](LICENSE.md)
->  
-> [<img alt="Downloads" src="https://img.shields.io/github/downloads/BlueWitherer/Template/total?style=for-the-badge&logo=geode&logoColor=ffffff&label=Downloads">](https://geode-sdk.org/mods/cheeseworks.template)
-
-> [!TIP]
-> *This mod has settings you can utilize to customize your experience.*
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://kofi.cheeseworks.gay/)
+</div>
 
 ---
 
@@ -29,7 +28,7 @@ There's MORE?! Shut up...
 ---
 
 ### Credits
-- **[ArcticWoof](https://www.github.com/DumbCaveSpider/)**: guy i met next to a dumpster :P
+- **[aprycyn](https://github.com/cattodev/)**: bro faaaaattt
 
 ---
 

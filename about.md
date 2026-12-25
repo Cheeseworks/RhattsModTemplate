@@ -1,10 +1,9 @@
 # Rhatt's Mod Template
 **My mod template for convenience!**
 
-*by [Cheeseworks](user:6408873)!*
+<cd>by [Cheeseworks](user:6408873)!</c>
 
-> ![✳️](frame:collaborationIcon_001.png) <cg>*This mod has settings you can utilize to customize your experience.*</c>
-
+![🌐](frame:geode.loader/homepage.png?scale=0.375) <cl>This is an **online** mod. **Check [status.cheeseworks.gay](https://status.cheeseworks.gay/)** before reporting any connectivity issues!</c>
 ---
 
 ## About
@@ -23,7 +22,7 @@ There's MORE?! Shut up...
 ---
 
 ### Credits
-- **[ArcticWoof](user:7689052)**: guy i met next to a dumpster :P
+- **[aprycyn](user:7711499)**: bro faaaaattt
 
 ---
 
